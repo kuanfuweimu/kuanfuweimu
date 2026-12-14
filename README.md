@@ -20,7 +20,7 @@ Working at the intersection of brand visuals, audiovisual film, and new media �
     </td>
     <td width="50%" align="center">
       <a href="https://www.kuanfuweimu.com/artworks/data-moss/">
-        <img src="https://www.kuanfuweimu.com/media/selected/data-moss/hero-original.png" alt="DATA MOSS — Real-time Audiovisual Installation" width="100%" />
+        <img src="https://www.kuanfuweimu.com/media/selected/data-moss/cover.webp" alt="DATA MOSS — Real-time Audiovisual Installation" width="100%" />
       </a>
       <sub><b>DATA MOSS</b> · 10th Bi-City Biennale (2025)</sub>
     </td>
